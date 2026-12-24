@@ -8,6 +8,7 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 
 - [Murata DHS / DHR cross-reference](https://hvc-capacitor.github.io/murata-dhs-dhr-cross-reference/) — discontinued screw-terminal and radial HV ceramic capacitors
 - [Vishay 715C cross-reference](https://hvc-capacitor.github.io/vishay-715c-cross-reference/) — 10–50 kV N4700 screw-terminal series
+- [Vishay HVCC / 615R cross-reference](https://hvc-capacitor.github.io/vishay-hvcc-615r-cross-reference/) — radial-leaded 71-part cross-reference
 - [TDK UHV / FHV alternative](https://hvc-capacitor.github.io/tdk-uhv-fhv-alternative/) — ultra-high-voltage screw-terminal capacitors
 - [AVX HP / HD alternative](https://hvc-capacitor.github.io/avx-screw-terminal-capacitor-alternative/) — end-of-life screw-terminal capacitors
 - [SAMWHA alternative](https://hvc-capacitor.github.io/samwha-hv-ceramic-capacitor-alternative/)
@@ -15,6 +16,7 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 
 ## Resistors (thick film, high voltage)
 
+[HVR high energy disc](https://hvc-capacitor.github.io/hvr-high-energy-resistor-alternative/) ·
 [OHMITE](https://hvc-capacitor.github.io/ohmite-hv-resistor-alternative/) ·
 [EBG](https://hvc-capacitor.github.io/ebg-hv-resistor-alternative/) ·
 [Vishay](https://hvc-capacitor.github.io/vishay-hv-resistor-alternative/) ·
@@ -28,6 +30,9 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 ## Diodes
 
 - [HVCA alternative guide](https://hvc-capacitor.github.io/hvca-alternative-guide/)
+- [EDI high voltage diode and stack cross-reference](https://hvc-capacitor.github.io/edi-high-voltage-diode-alternative/) — 132 models
+- [VMI high voltage diode and stack cross-reference](https://hvc-capacitor.github.io/vmi-high-voltage-diode-alternative/) — 112 models
+- [Fuji Electric ESJA / ESJC EOL cross-reference](https://hvc-capacitor.github.io/fuji-electric-hv-diode-alternative/) — 84 discontinued models
 - [Diotec alternative](https://hvc-capacitor.github.io/diotec-diode-alternative/)
 - [SEMIKRON / SEMTECH alternative](https://hvc-capacitor.github.io/semikron-diode-alternative/)
 
