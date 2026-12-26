@@ -12,7 +12,7 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 - [TDK UHV / FHV alternative](https://hvc-capacitor.github.io/tdk-uhv-fhv-alternative/) — ultra-high-voltage screw-terminal capacitors
 - [AVX HP / HD alternative](https://hvc-capacitor.github.io/avx-screw-terminal-capacitor-alternative/) — end-of-life screw-terminal capacitors
 - [SAMWHA alternative](https://hvc-capacitor.github.io/samwha-hv-ceramic-capacitor-alternative/)
-- [Maida MDC cross-reference](https://hvc-capacitor.github.io/maida-mdc-cross-reference/) — 108 styles
+- [Maida/MDC cross-reference](https://hvc-capacitor.github.io/maida-mdc-cross-reference/) — 107 PDC styles + 1 customer-specific part
 - [HEC / Vishay RF power alternative](https://hvc-capacitor.github.io/hec-vishay-rf-power-capacitor-alternative/) — HT50 / HT57 types
 
 ## Resistors (thick film, high voltage)
