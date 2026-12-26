@@ -12,6 +12,7 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 - [TDK UHV / FHV alternative](https://hvc-capacitor.github.io/tdk-uhv-fhv-alternative/) — ultra-high-voltage screw-terminal capacitors
 - [AVX HP / HD alternative](https://hvc-capacitor.github.io/avx-screw-terminal-capacitor-alternative/) — end-of-life screw-terminal capacitors
 - [SAMWHA alternative](https://hvc-capacitor.github.io/samwha-hv-ceramic-capacitor-alternative/)
+- [Maida MDC cross-reference](https://hvc-capacitor.github.io/maida-mdc-cross-reference/) — 108 styles
 - [HEC / Vishay RF power alternative](https://hvc-capacitor.github.io/hec-vishay-rf-power-capacitor-alternative/) — HT50 / HT57 types
 
 ## Resistors (thick film, high voltage)
@@ -25,7 +26,12 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 [Caddock](https://hvc-capacitor.github.io/caddock-hv-resistor-alternative/) ·
 [KOA RK92](https://hvc-capacitor.github.io/koa-rk92-resistor-alternative/) ·
 [TT / Welwyn](https://hvc-capacitor.github.io/tt-electronics-welwyn-hv-resistor-alternative/) ·
-[OHMCRAFT / HYMEG](https://hvc-capacitor.github.io/ohmcraft-hymeg-alternative/)
+[OHMCRAFT / HYMEG](https://hvc-capacitor.github.io/ohmcraft-hymeg-alternative/) ·
+[SRT-Restech](https://hvc-capacitor.github.io/srt-restech-resistor-alternative/) ·
+[MGC Next](https://hvc-capacitor.github.io/mgc-next-resistor-alternative/) ·
+[Murata MHR](https://hvc-capacitor.github.io/murata-mhr-resistor-alternative/) ·
+[Nikkohm](https://hvc-capacitor.github.io/nikkohm-hv-resistor-alternative/) ·
+[Stackpole HVAM](https://hvc-capacitor.github.io/stackpole-hvam-resistor-alternative/)
 
 ## Diodes
 
@@ -33,6 +39,14 @@ Cross-reference and replacement data for discontinued and hard-to-source high vo
 - [EDI high voltage diode and stack cross-reference](https://hvc-capacitor.github.io/edi-high-voltage-diode-alternative/) — 132 models
 - [VMI high voltage diode and stack cross-reference](https://hvc-capacitor.github.io/vmi-high-voltage-diode-alternative/) — 112 models
 - [Fuji Electric ESJA / ESJC EOL cross-reference](https://hvc-capacitor.github.io/fuji-electric-hv-diode-alternative/) — 84 discontinued models
+- [SSDI high voltage diode and stack cross-reference](https://hvc-capacitor.github.io/ssdi-high-voltage-diode-alternative/) — 226 models
+- [Microsemi high voltage diode stack cross-reference](https://hvc-capacitor.github.io/microsemi-high-voltage-diode-alternative/) — 29 models
+- [Sanken UX high voltage diode cross-reference](https://hvc-capacitor.github.io/sanken-ux-high-voltage-diode-alternative/) — 8 models
+- [Origin Electric high voltage diode cross-reference](https://hvc-capacitor.github.io/origin-electric-hv-diode-alternative/) — 16 models
+- [Philips / NXP high voltage diode cross-reference](https://hvc-capacitor.github.io/philips-nxp-hv-diode-alternative/) — 10 models
+- [Toshiba high voltage diode cross-reference](https://hvc-capacitor.github.io/toshiba-hv-diode-alternative/) — 4 models
+- [Yenyo high voltage diode cross-reference](https://hvc-capacitor.github.io/yenyo-hv-diode-alternative/) — 14 models
+- [Ocram high voltage diode cross-reference](https://hvc-capacitor.github.io/ocram-hv-diode-alternative/) — 2 models
 - [Diotec alternative](https://hvc-capacitor.github.io/diotec-diode-alternative/)
 - [SEMIKRON / SEMTECH alternative](https://hvc-capacitor.github.io/semikron-diode-alternative/)
 
